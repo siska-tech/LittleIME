@@ -35,6 +35,7 @@ function part(name) {
   const bytes = fs.readFileSync(path.join(dictionaries, name));
   if (sha256(bytes) !== published[name].sha256) throw Error("Not the published dictionary: " + name);
   const packed = gzipSync(bytes, { level: 9 });
+  packed[9] = 255; // the operating system is not part of the content
   return { url: asset(packed, "bin"), sha256: sha256(bytes), gzip: true, bytes: bytes.length, transfer: packed.length };
 }
 const model = name => ({ name, lex: part(`web-${name}.lxp`), conn: part(`web-${name}.csm`) });

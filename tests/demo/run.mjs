@@ -159,7 +159,7 @@ await test("cancel, backspace, undo, clear, copy and modes", async () => {
   await type(tab, "abc");
   same(await value(tab), "カメラabc", "modes");
   await tab.click("#copy");
-  yes(/コピー/u.test(await status(tab)), "copy says nothing");
+  await tab.waitForFunction(() => document.querySelector("#readiness").textContent.includes("コピー"), null, { timeout: 5000 });
   if (engine === "chromium") same(await tab.evaluate(() => navigator.clipboard.readText()), "カメラabc", "clipboard");
   await tab.click("#clear");
   same(await value(tab), "", "clear");
