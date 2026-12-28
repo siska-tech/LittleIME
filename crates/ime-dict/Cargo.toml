@@ -1,0 +1,21 @@
+[package]
+name = "ime-dict"
+description = "Zero-copy, no_std / no_alloc reader and format definition for the LIDC binary dictionary."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+ime-core = { workspace = true }
+
+[dev-dependencies]
+# Cargo allows a dev-dependency cycle: builder -> dict, tests(dev) -> builder.
+ime-builder = { path = "../ime-builder" }
+
+[features]
+default = []
+window-metrics = []
+
+[lints.rust]
+unsafe_code = "forbid"

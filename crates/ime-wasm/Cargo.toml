@@ -1,0 +1,32 @@
+[package]
+name = "ime-wasm"
+description = "Browser/WASM adapter: raw extern \"C\" surface over the shared no_std core, with hand-written JS glue (no wasm-bindgen, zero dependencies)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[features]
+startup-probe = []
+contextual-probe = ["ime-ja/contextual"]
+contextual-edit = ["contextual-probe"]
+
+[dependencies]
+ime-core = { workspace = true }
+ime-dict = { workspace = true }
+ime-ja = { workspace = true }
+
+[dev-dependencies]
+ime-builder = { path = "../ime-builder" }
+
+[lints.rust]
+# NOTE: this host/browser boundary crate is the one crate that may carry the
+# unsafe-*classified* `#[no_mangle]` attribute, required to export a raw
+# extern "C" surface without pulling in wasm-bindgen (which would add a
+# dependency). The engine crates
+# (`ime-core`, `ime-dict`, `ime-ja`) keep `unsafe_code = "forbid"`.
+unsafe_code = "allow"
+missing_docs = "deny"

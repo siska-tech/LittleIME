@@ -1,0 +1,67 @@
+{
+  "comment": "Everything the published dictionaries are made from. bytes and sha256 are checked before use.",
+  "mozc": {
+    "commit": "2b9916deb8204f121a91e6ddad7bf88f0567d706",
+    "base": "https://raw.githubusercontent.com/google/mozc/2b9916deb8204f121a91e6ddad7bf88f0567d706/src/data/dictionary_oss/",
+    "files": {
+      "dictionary00.txt": {
+        "bytes": 7117042,
+        "sha256": "039b20a4b438ab7093b5ac4cef156dac0b14b1a9085eaa8e2f1fb22be7c25e69"
+      },
+      "dictionary01.txt": {
+        "bytes": 6379481,
+        "sha256": "520eff6061e4c5e353c9be3e5c1a15045073cf9f0a923dddac49a9ad326c1271"
+      },
+      "dictionary02.txt": {
+        "bytes": 6494703,
+        "sha256": "179724de6225d211ccaff4b9cffc77bb3c0efdb741b8048d732cc21f5732c2f1"
+      },
+      "dictionary03.txt": {
+        "bytes": 7372167,
+        "sha256": "ce17e3b0bcc99e93f62bfffce2a90b949cbddd1888ae39f8eed5ce1e39db8886"
+      },
+      "dictionary04.txt": {
+        "bytes": 5353565,
+        "sha256": "344ffdeb3e47da57bd61f205d44c7e603a3133c650efbe6fb2ebf1ba1d2cb85e"
+      },
+      "dictionary05.txt": {
+        "bytes": 5285802,
+        "sha256": "9b19fc5846dd7cb99ce8c042b4323221c612fe7a4ad74dae76d8709b3f3a188f"
+      },
+      "dictionary06.txt": {
+        "bytes": 5342742,
+        "sha256": "81fdbd1c2c43be71c9fb29008be4816f2b67077a19c3ce9360c6f7a9b0de983b"
+      },
+      "dictionary07.txt": {
+        "bytes": 5296664,
+        "sha256": "22313f1e26bf6c79ae01e1097f64a610014025e3ae3de3ff9f0687084ec7f835"
+      },
+      "dictionary08.txt": {
+        "bytes": 4859410,
+        "sha256": "65bb3f78f21dbe07597dbf484cdbf36a3d8a287c7eb02e32bdbb0523679d21bb"
+      },
+      "dictionary09.txt": {
+        "bytes": 6656910,
+        "sha256": "4de999526072040953294b2b326db4a0064a2e896213246f6eb0969caf7cf5ce"
+      },
+      "id.def": {
+        "bytes": 151747,
+        "sha256": "07a05a268c3783b7e02b36e4aa591555a2dd19a1f3c93891576740761c154f2d"
+      },
+      "connection_single_column.txt": {
+        "bytes": 36432016,
+        "sha256": "07aa59453223ecbff74739b5219da7bfdc6a3691a6f8a13a56fc2d4d509432c5"
+      }
+    }
+  },
+  "gsd": {
+    "release": "r2.18",
+    "base": "https://raw.githubusercontent.com/UniversalDependencies/UD_Japanese-GSD/r2.18/",
+    "files": {
+      "ja_gsd-ud-train.conllu": {
+        "bytes": 40583344,
+        "sha256": "99f67fd88257e7cfe81d81c4b8ee98aff85fc22bb525d907475a2856c8cfa9f3"
+      }
+    }
+  }
+}

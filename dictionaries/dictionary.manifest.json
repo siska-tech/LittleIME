@@ -1,0 +1,15 @@
+{
+  "format": "LIDC",
+  "format_version": 1,
+  "dictionary": "dictionaries/ja-mini.bin",
+  "dict_id": 2501548981,
+  "builder": { "name": "ime-builder", "version": "0.1.0" },
+  "transform": "TSV -> sorted LIDC v1 (raw index + string pool, no compression)",
+  "sources": [{ "name": "tests/fixtures/ja-mini.tsv", "url": "", "license_note": "self-authored test dictionary; MIT OR Apache-2.0", "files": [
+    { "path": "tests/fixtures/ja-mini.tsv", "sha256": "3caf22401d856caee19259de8b25f774da518b5df87936bde420860b06552bf9" }
+  ] }],
+  "entry_count": 542,
+  "unique_reading_count": 489,
+  "unique_surface_count": 533,
+  "deterministic": true
+}

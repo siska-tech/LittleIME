@@ -1,0 +1,25 @@
+[package]
+name = "ime-ja"
+description = "Japanese language engine: table-driven romaji FSM, kana conversion, bounded fixed-capacity conversion session."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+ime-core = { workspace = true }
+ime-dict = { workspace = true }
+
+[dev-dependencies]
+ime-builder = { path = "../ime-builder" }
+
+[features]
+default = ["contextual"]
+contextual = []
+embedded-dictionary = ["contextual"]
+compact-lexicon = ["embedded-dictionary"]
+compact-stream = ["compact-lexicon"]
+compact-stream-metrics = ["compact-stream", "ime-dict/window-metrics"]
+
+[lints.rust]
+unsafe_code = "forbid"

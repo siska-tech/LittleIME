@@ -1,0 +1,11 @@
+{
+  "total_bytes": 17486,
+  "header_bytes": 48,
+  "index_bytes": 8672,
+  "pool_bytes": 8691,
+  "pos_bytes": 74,
+  "entry_count": 542,
+  "unique_reading_count": 489,
+  "unique_surface_count": 533,
+  "bytes_per_entry_avg": 32.26
+}

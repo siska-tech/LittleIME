@@ -1,0 +1,52 @@
+# LittleIME annotated readings v1. AI-authored local evaluation.
+# reading<TAB>expected<TAB>category<TAB>provenance<TAB>kind
+おはようございます	おはようございます	greetings	ai	sentence
+こんにちは	こんにちは	greetings	ai	sentence
+こんばんは	こんばんは	greetings	ai	sentence
+おやすみなさい	おやすみなさい	greetings	ai	sentence
+ありがとうございます	ありがとうございます	greetings	ai	sentence
+どうもありがとうございます	どうもありがとうございます	greetings	ai	sentence
+しつれいします	失礼します	greetings	ai	sentence
+おつかれさまです	お疲れ様です	greetings	ai	sentence
+よろしくおねがいします	よろしくお願いします	greetings	ai	sentence
+もういちどおねがいします	もう一度お願いします	greetings	ai	sentence
+ちょっとまってください	ちょっと待ってください	request	ai	sentence
+きょうはあついですね	今日は暑いですね	weather	ai	sentence
+あしたはあめがふりそうです	明日は雨が降りそうです	weather	ai	sentence
+きのうはさむかったです	昨日は寒かったです	weather	ai	sentence
+いまなんじですか	今何時ですか	question	ai	sentence
+といれはどこですか	トイレはどこですか	question	ai	sentence
+えきまであるいてどれぐらいですか	駅まで歩いてどれぐらいですか	question	ai	sentence
+これはいくらですか	これはいくらですか	question	ai	sentence
+すこしおおきくしてください	少し大きくしてください	request	ai	sentence
+おひさしぶりですね	お久しぶりですね	greetings	ai	sentence
+おげんきですか	お元気ですか	greetings	ai	sentence
+きょうのでんしゃはおくれています	今日の電車は遅れています	transit	ai	sentence
+そのしりょうをあしたまでにおくってください	その資料を明日までに送ってください	request	ai	sentence
+にほんごのほんをかいました	日本語の本を買いました	common	ai	sentence
+はしのうえではしをおとしました	橋の上で箸を落としました	homophone	ai	sentence
+あめがやんだらそとにでます	雨がやんだら外に出ます	weather	ai	sentence
+あたらしいきかいのつかいかたをおしえてください	新しい機械の使い方を教えてください	request	ai	sentence
+のこりのじかんはじゅっぷんです	残りの時間は十分です	common	ai	sentence
+けんしょう	検証	common	ai	word
+しゅうせい	修正	common	ai	word
+にほん	日本	common	ai	word
+とうきょう	東京	place	ai	word
+ほうこくしょ	報告書	common	ai	word
+かいぎしつ	会議室	business	ai	word
+たべました	食べました	inflection	ai	word
+あるかなかった	歩かなかった	inflection	ai	word
+よまれる	読まれる	inflection	ai	word
+およいで	泳いで	inflection	ai	word
+あたらしかった	新しかった	inflection	ai	word
+さむくない	寒くない	inflection	ai	word
+いそがせる	急がせる	inflection	ai	word
+くらかった	暗かった	inflection	ai	word
+ぬへぬほ		nonce	ai	word
+たびぴゅる		nonce	ai	word
+ぬぞろっぷ		nonce	ai	word
+ときゅみら		nonce	ai	word
+たんふみょ		nonce	ai	word
+へんぴょらん		nonce	ai	word
+KX-42あお		mixed	ai	word
+ぬへ M7		mixed	ai	word

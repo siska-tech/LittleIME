@@ -1,0 +1,20 @@
+[package]
+name = "ime-builder"
+description = "Host-side (std) reproducible LIDC dictionary builder: TSV in, dictionary.bin + manifests out. Never a dependency of the runtime core."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+ime-dict = { workspace = true }
+
+[lib]
+name = "ime_builder"
+
+[[bin]]
+name = "ime-builder"
+path = "src/main.rs"
+
+[lints.rust]
+unsafe_code = "forbid"

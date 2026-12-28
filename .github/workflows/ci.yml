@@ -1,0 +1,27 @@
+name: ci
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install stable --profile minimal && rustup default stable
+      - run: rustup target add thumbv6m-none-eabi thumbv8m.main-none-eabihf wasm32-unknown-unknown
+      - run: cargo test --workspace --locked
+      - run: cargo test -p ime-ja --all-features --locked
+      - run: cargo run -p ime-ja --example basic --locked
+      - run: cargo build --release --lib -p ime-ja --features compact-stream --target thumbv6m-none-eabi --locked
+      - run: cargo build --release --lib -p ime-ja --features compact-stream --target thumbv8m.main-none-eabihf --locked
+      - run: cargo build --release -p ime-wasm --features contextual-edit --target wasm32-unknown-unknown --locked
+      - name: The same source gives the same dictionary
+        shell: pwsh
+        run: |
+          cargo run -q --locked -p ime-builder -- build tests/fixtures/ja-mini.tsv --out target/ci/a.bin
+          if ((Get-FileHash target/ci/a.bin).Hash -ne (Get-FileHash dictionaries/ja-mini.bin).Hash) { exit 1 }

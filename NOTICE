@@ -1,0 +1,16 @@
+LittleIME
+
+The program code is available under MIT or Apache-2.0, at your option
+(LICENSE-MIT, LICENSE-APACHE).
+
+The dictionaries made from the Mozc open-source dictionary contain material
+Copyright 2010-2018, Google Inc., and
+Copyright 2000, 2001, 2002, 2003 Nara Institute of Science and Technology.
+A large portion of those entries originates from ICOT Free Software, which
+comes with NO WARRANTY. The complete notices are in licenses/mozc-LICENSE.txt
+and must stay with every copy of such a dictionary.
+
+The dictionary micro.clp also uses word counts from UD Japanese GSD and is
+distributed under CC BY-SA 4.0. See DICTIONARY-LICENSES.md for the credits.
+
+LittleIME is not a Google product and is not endorsed by Google.

@@ -1,0 +1,20 @@
+[package]
+name = "ime-cli"
+description = "Native demo CLI: interactive and scripted romaji KKC over the shared no_std core."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+ime-core = { workspace = true }
+ime-dict = { workspace = true }
+ime-ja = { workspace = true, features = ["contextual"] }
+ime-builder = { path = "../ime-builder" }
+
+[[bin]]
+name = "ime-cli"
+path = "src/main.rs"
+
+[lints.rust]
+unsafe_code = "forbid"

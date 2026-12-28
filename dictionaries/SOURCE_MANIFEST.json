@@ -1,0 +1,6 @@
+{
+  "sources": [
+    { "path": "tests/fixtures/ja-mini.tsv", "sha256": "3caf22401d856caee19259de8b25f774da518b5df87936bde420860b06552bf9" }
+  ],
+  "license_note": "self-authored test dictionary; MIT OR Apache-2.0"
+}

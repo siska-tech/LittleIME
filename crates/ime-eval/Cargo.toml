@@ -1,0 +1,27 @@
+[package]
+name = "ime-eval"
+description = "Independent conversion-quality evaluation harness (Top-k, MRR, CER, unsupported-feature accounting)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+ime-core = { workspace = true }
+ime-dict = { workspace = true }
+ime-ja = { workspace = true, features = ["contextual"] }
+ime-builder = { path = "../ime-builder" }
+
+[[bin]]
+name = "ime-eval"
+path = "src/main.rs"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[features]
+embedded-dictionary = ["ime-ja/embedded-dictionary"]
+compact-lexicon = ["ime-ja/compact-lexicon"]
+
+
+

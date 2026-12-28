@@ -1,0 +1,331 @@
+# romaji<TAB>expected[<TAB>category]; empty expected = unknown-word case
+tsukue	机	common
+isu	椅子	common
+machi	町	common
+gogo	午後	common
+kotoshi	今年	common
+kin'youbi	金曜日	common
+haru	春	common
+aki	秋	common
+yuki	雪	common
+kaze	風	common
+umi	海	common
+tabemono	食べ物	common
+zasshi	雑誌	common
+e	絵	common
+ryokou	旅行	common
+gakkou	学校	common
+kazoku	家族	common
+tenki	天気	common
+sekai	世界	common
+kikan	機関	common
+roji	路地	common
+sakura	桜	common
+ooi	大い	inflected
+yowai	弱い	common
+jiko	自己	homophone
+kouka	効果	homophone
+seikaku	性格	homophone
+taisei	体制	homophone
+kougi	抗議	homophone
+koushin	更新	homophone
+kenshou	検証	homophone
+zenkou	前後	homophone
+seifu	政府	homophone
+houkou	方向	homophone
+genkou	原稿	homophone
+seitou	正当	ambiguous
+suzuki	鈴木	names
+tanaka	田中	names
+kobayashi	小林	names
+ishikawa	石川	names
+oota	太田	names
+yokoyama	横山	names
+hanako	花子	names
+yuuta	悠太	names
+masashi	雅史	names
+ichirou	一郎	names
+miyagiken	宮城県	places
+akitaken	秋田県	places
+niigataken	新潟県	places
+oosakafu	大阪府	places
+tottoriken	鳥取県	places
+okayamaken	岡山県	places
+hiroshimaken	広島県	places
+yamaguchiken	山口県	places
+tokushimaken	徳島県	places
+kagawaken	香川県	places
+kouchiken	高知県	places
+sagaken	佐賀県	places
+kagoshimaken	鹿児島県	places
+okinawaken	沖縄県	places
+kawasakishi	川崎市	places
+hiroshimashi	広島市	places
+oosakafuoosakashi	大阪府大阪市	address
+minatoku	港区	address
+chuuouku	中央区	address
+bunkyouku	文京区	address
+nichoume	二丁目	address
+juusho	住所	address
+yuubinbangou	郵便番号	address
+moji	文字	address
+koumoku	項目	address
+ni	二	numbers_dates
+kyuu	九	numbers_dates
+hyaku	百	numbers_dates
+gohyaku	五百	numbers_dates
+kyuuhyaku	九百	numbers_dates
+rokuzen	六千	numbers_dates
+kyuusen	九千	numbers_dates
+sanjuu	三十	numbers_dates
+nanajuu	七十	numbers_dates
+kyuujuu	九十	numbers_dates
+nigatsu	二月	numbers_dates
+shigatsu	四月	numbers_dates
+rokugatsu	六月	numbers_dates
+kugatsu	九月	numbers_dates
+juuichigatsu	十一月	numbers_dates
+tsuitachi	一日	numbers_dates
+mikka	三日	numbers_dates
+yokka	四日	numbers_dates
+ouka	七日	numbers_dates
+tooka	十日	numbers_dates
+juuichinichi	十一日	numbers_dates
+juuhachinichi	十八日	numbers_dates
+nijuushichinichi	二十七日	numbers_dates
+keiyaku	契約	business
+torihiki	取引	business
+zaiko	在庫	business
+zeikin	税金	business
+busho	部署	business
+oubo	応募	business
+shoushin	昇進	business
+hinban	品番	business
+gijutsu	技術	business
+zairyou	材料	business
+kaku	書く	inflected
+kakimasu	書きます	inflected
+kakanai	書かない	inflected
+kakanakatta	書かなかった	inflected
+yomu	読む	inflected
+yomimasu	読みます	inflected
+yomitai	読みたい	inflected
+yonda	読んだ	inflected
+hasu	話す	inflected
+hashimasu	話します	inflected
+hashimasen	話しません	inflected
+hashite	話して	inflected
+hashita	話した	inflected
+machimasen	待ちません	inflected
+shinu	死ぬ	inflected
+shinitai	死にたい	inflected
+shinanai	死なない	inflected
+shinanakatta	死ななかった	inflected
+tobimasen	飛びません	inflected
+tobitai	飛びたい	inflected
+tonde	飛んで	inflected
+tonda	飛んだ	inflected
+torimasu	取ります	inflected
+torimasen	取りません	inflected
+toranai	取らない	inflected
+tsukuru	作る	inflected
+tsukurimashita	作りました	inflected
+tsukurimasen	作りません	inflected
+tsukuritai	作りたい	inflected
+tsukuranai	作らない	inflected
+kikimasen	聞きません	inflected
+kikanai	聞かない	inflected
+aitai	会いたい	inflected
+atte	会って	inflected
+awanakatta	会わなかった	inflected
+iimashita	言いました	inflected
+iwanai	言わない	inflected
+iwanakatta	言わなかった	inflected
+kau	買う	inflected
+kaimasu	買います	inflected
+kaitai	買いたい	inflected
+tsukaimasu	使います	inflected
+asobimashita	遊びました	inflected
+oyogimasu	泳ぎます	inflected
+oyoganai	泳がない	inflected
+utaimashita	歌いました	inflected
+utaimasen	歌いません	inflected
+utatta	歌った	inflected
+utawanakatta	歌わなかった	inflected
+okurimasu	送ります	inflected
+okutte	送って	inflected
+okutta	送った	inflected
+okuranai	送らない	inflected
+hakobimashita	運びました	inflected
+hakobitai	運びたい	inflected
+sumu	住む	inflected
+sumimasu	住みます	inflected
+sumimasen	住みません	inflected
+sumanai	住まない	inflected
+haitta	入った	inflected
+hajirimasu	始まります	inflected
+hajirimashita	始まりました	inflected
+hajirimasen	始まりません	inflected
+owaranakatta	終らなかった	inflected
+araimasu	洗います	inflected
+araimasen	洗いません	inflected
+arawanai	洗わない	inflected
+urimasu	売ります	inflected
+urimashita	売りました	inflected
+utte	売って	inflected
+utta	売った	inflected
+uranai	売らない	inflected
+kaeru	帰る	inflected
+kaerimasen	帰りません	inflected
+kaeranakatta	帰らなかった	inflected
+iku	行く	inflected
+ikimashita	行きました	inflected
+ikimasen	行きません	inflected
+iita	行いた	inflected
+hajimaru	始る	inflected
+hajimarimasu	始ります	inflected
+hajimarimashita	始りました	inflected
+hajimatte	始って	inflected
+tabemashita	食べました	inflected
+tabeta	食べた	inflected
+miru	見る	inflected
+mite	見て	inflected
+nemashita	寝ました	inflected
+nemasen	寝ません	inflected
+netai	寝たい	inflected
+neta	寝た	inflected
+okita	起きた	inflected
+okinai	起きない	inflected
+oshiemashita	教えました	inflected
+oshienai	教えない	inflected
+kangaenai	考えない	inflected
+demasu	出ます	inflected
+detai	出たい	inflected
+denakatta	出なかった	inflected
+akemasu	開けます	inflected
+aketai	開けたい	inflected
+akete	開けて	inflected
+shimemasu	閉めます	inflected
+shimenakatta	閉めなかった	inflected
+oboeru	覚える	inflected
+oboenakatta	覚えなかった	inflected
+ukete	受けて	inflected
+ukenai	受けない	inflected
+shiraberu	調べる	inflected
+shirabemasen	調べません	inflected
+benkyoushimasu	勉強します	inflected
+renshuusuru	練習する	inflected
+renshuushita	練習した	inflected
+kensasuru	検索する	inflected
+kensashimasu	検索します	inflected
+kensashitai	検索したい	inflected
+kensashinakatta	検索しなかった	inflected
+tourokushita	登録した	inflected
+kakuninshimasu	確認します	inflected
+kakuninshimasen	確認しません	inflected
+kakuninshitai	確認したい	inflected
+kakuninshite	確認して	inflected
+kakuninshita	確認した	inflected
+kakuninshinai	確認しない	inflected
+soushinshitai	送信したい	inflected
+soushinshinakatta	送信しなかった	inflected
+henshuushimashita	編集しました	inflected
+henshuushimasen	編集しません	inflected
+yoyakushimashita	予約しました	inflected
+yoyakushitai	予約したい	inflected
+yoyakushinai	予約しない	inflected
+henkousuru	変更する	inflected
+henkoushimashita	変更しました	inflected
+henkoushimasen	変更しません	inflected
+henkoushita	変更した	inflected
+henkoushinai	変更しない	inflected
+henkoushinakatta	変更しなかった	inflected
+soudanshite	相談して	inflected
+soudanshita	相談した	inflected
+soudanshinai	相談しない	inflected
+setsumeishimasu	説明します	inflected
+setsumeishitai	説明したい	inflected
+renrakusuru	連絡する	inflected
+renrakushitai	連絡したい	inflected
+renrakushita	連絡した	inflected
+ryokousuru	旅行する	inflected
+soujisuru	掃除する	inflected
+soujishitai	掃除したい	inflected
+soujishinai	掃除しない	inflected
+shoukaishinai	紹介しない	inflected
+seisanshimasu	生産します	inflected
+seisanshimashita	生産しました	inflected
+seisanshitai	生産したい	inflected
+seisanshinai	生産しない	inflected
+hanbaisuru	販売する	inflected
+hanbaishinai	販売しない	inflected
+kuru	来る	inflected
+kimashita	来ました	inflected
+kite	来て	inflected
+yasui	安い	inflected
+atarashii	新い	inflected
+atarashikatta	新かった	inflected
+furukatta	古かった	inflected
+furukunai	古くない	inflected
+ookute	大くて	inflected
+chiikatta	小かった	inflected
+chiikunai	小くない	inflected
+nagakunai	長くない	inflected
+hayai	早い	inflected
+osokute	遅くて	inflected
+muzukai	難い	inflected
+muzukakatta	難かった	inflected
+yowakatta	弱かった	inflected
+isogakatta	忙かった	inflected
+tanoi	楽い	inflected
+oikute	美味くて	inflected
+samui	寒い	inflected
+samukute	寒くて	inflected
+kanpai	乾杯	mixed
+tukue	机	mixed
+asita	明日	mixed
+sensyuu	先週	mixed
+kotosi	今年	mixed
+huyu	冬	mixed
+seibetu	性別	mixed
+syumi	趣味	mixed
+syukudai	宿題	mixed
+tuyoi	強い	mixed
+kensyou	検証	mixed
+kinnyoubi	金曜日	mixed
+kanagawakennyokohamashi	神奈川県横浜市	mixed
+honnya	本屋	mixed
+sann	山	mixed
+hagepi		unknown
+nenotimu		unknown
+hupopa		unknown
+kamokuke		unknown
+pehizi		unknown
+numitoko		unknown
+nokukuta		unknown
+mirumeku		unknown
+bamusene		unknown
+nonabiku		unknown
+semiriru		unknown
+suremeku		unknown
+dayazi		unknown
+kutomemu		unknown
+misonora		unknown
+mokomane		unknown
+rakonotu		unknown
+dezeyo		unknown
+papozo		unknown
+mibunama		unknown
+yowuga		unknown
+dudehu		unknown
+busitasa		unknown
+sasonuni		unknown
+kumamatu		unknown
+pepiga		unknown
+rotesese		unknown
+kometaso		unknown
+nokaramo		unknown
+memabeni		unknown
+zudida		unknown
+rikubike		unknown
+tononabu		unknown

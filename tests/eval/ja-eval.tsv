@@ -1,0 +1,1103 @@
+# ja-eval independent conversion-quality corpus (frozen).
+# columns: romaji	e	c	category	provenance	kind
+# authored independently of any dictionary; expected != dictionary top-frequency surface. NEVER tune the engine on this file.
+kenshou	検証	common	ai	word
+shoubei	証憑	common	ai	word
+hokokusho	報告書	common	ai	word
+hokoku	報告	common	ai	word
+uriage	売上	common	ai	word
+demae	手前	common	ai	word
+uchigawa	内側	common	ai	word
+tonari	隣	common	ai	word
+katamari	固まり	common	ai	word
+katachi	形	common	ai	word
+okusama	奥様	common	ai	word
+ryougan	両端	common	ai	word
+gaito	在外	common	ai	word
+gyokai	業界	common	ai	word
+naishin	内心	common	ai	word
+zangyou	残業	common	ai	word
+teishutsu	提出	common	ai	word
+teian	提案	common	ai	word
+annai	案内	common	ai	word
+annaijou	案内状	common	ai	word
+shoukai	紹介	common	ai	word
+omowaku	思惑	common	ai	word
+omoikiri	思い切り	common	ai	word
+tsukiai	付き合い	common	ai	word
+tsuzuki	続き	common	ai	word
+tsugou	都合	common	ai	word
+dokuritsu	独立	common	ai	word
+dokushin	独身	common	ai	word
+hitoribocchi	一人ぼっち	common	ai	word
+futari	二人	common	ai	word
+futatsu	二つ	common	ai	word
+mittsu	三つ	common	ai	word
+itsuka	五日	common	ai	word
+tokonatsu	常夏	common	ai	word
+hirumae	昼前	common	ai	word
+yoiyami	宵闇	common	ai	word
+yuyake	夕焼け	common	ai	word
+yozora	夜空	common	ai	word
+tsukimi	月見	common	ai	word
+hanabi	花火	common	ai	word
+shougaisha	障害者	common	ai	word
+fuyou	不要	common	ai	word
+juyou	重要	common	ai	word
+yoyuu	余裕	common	ai	word
+yousei	要素	common	ai	word
+ginou	技能	common	ai	word
+gakuuryoku	学力	common	ai	word
+shikaku	資格	common	ai	word
+sentakumono	洗濯物	common	ai	word
+hoshimono	干し物	common	ai	word
+iroiro	色々	common	ai	word
+norikoshi	乗り越し	common	ai	word
+okawari	お代わり	common	ai	word
+gohan	ご飯	common	ai	word
+misoshiru	味噌汁	common	ai	word
+tsukemono	漬物	common	ai	word
+nattou	納豆	common	ai	word
+bentou	弁当	common	ai	word
+yuushoku	夕食	common	ai	word
+asagohan	朝ご飯	common	ai	word
+bangohan	晩ご飯	common	ai	word
+shokudou	食堂	common	ai	word
+shokutaku	食卓	common	ai	word
+hashi	箸	common	ai	word
+chawan	茶碗	common	ai	word
+hidarite	左手	common	ai	word
+migite	右手	common	ai	word
+hiza	膝	common	ai	word
+kakato	踵	common	ai	word
+houbei	頬	common	ai	word
+hitai	額	common	ai	word
+mabuta	瞼	common	ai	word
+hohoemi	微笑み	common	ai	word
+egao	笑顔	common	ai	word
+tegakari	手がかり	common	ai	word
+tayori	便り	common	ai	word
+kaidan	階段	common	ai	word
+dansei	男性	common	ai	word
+josei	女性	common	ai	word
+kodomo	子供	common	ai	word
+oyako	親子	common	ai	word
+furusato	故郷	common	ai	word
+sekinin	責任	common	ai	word
+sumai	住まい	common	ai	word
+sumikomi	住み込み	common	ai	word
+uchiage	打ち上げ	common	ai	word
+nengajou	年賀状	common	ai	word
+otoshidama	お年玉	common	ai	word
+kadomatsu	門松	common	ai	word
+hatsumoude	初詣	common	ai	word
+setsubun	節分	common	ai	word
+higan	彼岸	common	ai	word
+obon	お盆	common	ai	word
+tanabata	七夕	common	ai	word
+akatsuki	暁	common	ai	word
+shinpaku	深夜	common	ai	word
+mayonaka	真夜中	common	ai	word
+akegata	明け方	common	ai	word
+higure	日暮れ	common	ai	word
+hima	暇	common	ai	word
+isogashii	忙しい	common	ai	word
+taihen	大変	common	ai	word
+daijoubu	大丈夫	common	ai	word
+kanarazu	必ず	common	ai	word
+zehi	是非	common	ai	word
+heta	下手	common	ai	word
+jouzu	上手	common	ai	word
+kanou	可能	common	ai	word
+fuka	不可	common	ai	word
+kanpeki	完璧	common	ai	word
+benkyou	勉強	common	ai	word
+shugyou	修行	common	ai	word
+kenkyuu	研究	common	ai	word
+jisshuu	実習	common	ai	word
+renshuu	練習	common	ai	word
+fukushuu	復習	common	ai	word
+yogen	予言	common	ai	word
+yosou	予想	common	ai	word
+kitei	期待	common	ai	word
+shittai	失態	common	ai	word
+shimai	姉妹	common	ai	word
+kyoudai	兄弟	common	ai	word
+hatsuon	発音	common	ai	word
+kotoba	言葉	common	ai	word
+girei	義理	common	ai	word
+housoku	法則	common	ai	word
+kisoku	規則	common	ai	word
+kimari	決まり	common	ai	word
+tetsudai	手伝い	common	ai	word
+miwake	見分け	common	ai	word
+kizuna	絆	common	ai	word
+warai	笑い	common	ai	word
+namida	涙	common	ai	word
+uso	嘘	common	ai	word
+makoto	誠	common	ai	word
+chie	知恵	common	ai	word
+shikou	思考	common	ai	word
+shinpai	心配	common	ai	word
+tanomoshii	頼もしい	common	ai	word
+urayamashii	羨ましい	common	ai	word
+muzukashii	難しい	common	ai	word
+yawarakai	柔らかい	common	ai	word
+katai	硬い	common	ai	word
+chikara	力	common	ai	word
+midori	緑	common	ai	word
+iro	色	common	ai	word
+shikisai	色彩	common	ai	word
+kehai	気配	common	ai	word
+kizuki	兆し	common	ai	word
+yasashii	優しい	common	ai	word
+kiken	危険	common	ai	word
+anzen	安全	common	ai	word
+tashika	確か	common	ai	word
+hontou	本当	common	ai	word
+mattaku	全く	common	ai	word
+sugata	姿	common	ai	word
+kakujitsu	確実	common	ai	word
+tachiyomi	立ち読み	common	ai	word
+yomikake	読みかけ	common	ai	word
+hibiki	響き	common	ai	word
+akaji	赤字	business	ai	word
+ageku	揚げ句	business	ai	word
+achuu	午前中	business	ai	word
+aisou	愛想	business	ai	word
+iromono	色物	business	ai	word
+ukeoi	請け負い	business	ai	word
+uketsuke	受け付け	business	ai	word
+ukeire	受入れ	business	ai	word
+uketori	受け取り	business	ai	word
+unpan	運搬	business	ai	word
+unsou	運送	business	ai	word
+ekiin	役員	business	ai	word
+enchou	延長	business	ai	word
+youkyuu	要求	business	ai	word
+kagiri	限り	business	ai	word
+kakuusha	各社	business	ai	word
+kakuyaku	確約	business	ai	word
+kamise	上物	business	ai	word
+shainyuu	借入	business	ai	word
+kessan	決算	business	ai	word
+kessai	決裁	business	ai	word
+kessha	結社	business	ai	word
+gesshu	月収	business	ai	word
+minaoshi	見直し	business	ai	word
+kenin	責任	business	ai	word
+hanbai	販売	business	ai	word
+koumu	公務	business	ai	word
+kounyuu	購入	business	ai	word
+kouchiku	構築	business	ai	word
+kouba	工場	business	ai	word
+koukoku	公告	business	ai	word
+chingin	賃金	business	ai	word
+sagaku	差額	business	ai	word
+sashiire	挿入	business	ai	word
+shihai	支配	business	ai	word
+shiharai	支払	business	ai	word
+jikkou	実行	business	ai	word
+jitai	事態	business	ai	word
+shussho	出所	business	ai	word
+shozoku	所属	business	ai	word
+shomeisho	証明書	business	ai	word
+hoshounin	保証人	business	ai	word
+shoyuusha	所有者	business	ai	word
+shokai	初回	business	ai	word
+shokumu	職務	business	ai	word
+shouhyou	商標	business	ai	word
+shoumu	商務	business	ai	word
+shinkoku	申告	business	ai	word
+shinsa	審査	business	ai	word
+shinsei	申請	business	ai	word
+shinseisha	申請者	business	ai	word
+shin'you	信用	business	ai	word
+suikko	推進	business	ai	word
+suitei	推定	business	ai	word
+seiyuu	成約	business	ai	word
+seisan	清算	business	ai	word
+seisan'aita	生産額	business	ai	word
+zeiritsu	税率	business	ai	word
+sen'you	占領	business	ai	word
+taisaku	対策	business	ai	word
+daihyousha	代表者	business	ai	word
+tachiai	立会い	business	ai	word
+tanka	単価	business	ai	word
+chinginmeisai	賃金明細	business	ai	word
+chafuku	着服	business	ai	word
+choukan	長官	business	ai	word
+chouju	聴取	business	ai	word
+choutatsu	調達	business	ai	word
+chouin	調印	business	ai	word
+chousetsu	調整	business	ai	word
+choushuu	徴収	business	ai	word
+chosei	調停	business	ai	word
+tsuuka	通貨	business	ai	word
+tsuuchi	通知	business	ai	word
+tsuuyaku	通訳	business	ai	word
+tsuuki	通期	business	ai	word
+tekiyou	適用	business	ai	word
+tekiou	適応	business	ai	word
+tekka	価格	business	ai	word
+touki	当期	business	ai	word
+tousho	投書	business	ai	word
+touhyou	投票	business	ai	word
+tokkyo	特許	business	ai	word
+tokutei	特定	business	ai	word
+tokuyou	特約	business	ai	word
+chuukai	仲介	business	ai	word
+naouri	直売	business	ai	word
+niju	二重	business	ai	word
+nenpo	年報	business	ai	word
+hakusho	白書	business	ai	word
+keiryou	計量	business	ai	word
+keiri	経理	business	ai	word
+keiei	経営	business	ai	word
+keieikikaku	経営企画	business	ai	word
+gekkan	月刊	business	ai	word
+genka	原価	business	ai	word
+genshi	原資	business	ai	word
+kouza	勘定	business	ai	word
+koufu	交付	business	ai	word
+kouyu	公有	business	ai	word
+koushuu	公衆	business	ai	word
+kousou	構想	business	ai	word
+kouteki	公的	business	ai	word
+kouhi	公費	business	ai	word
+koutoku	購読	business	ai	word
+gyoumu	業務	business	ai	word
+gyousei	行政	business	ai	word
+gyouseishoshi	行政書士	business	ai	word
+gouin	合印	business	ai	word
+gappei	合併	business	ai	word
+kyoukou	強硬	business	ai	word
+kyouyo	供与	business	ai	word
+kyoudou	共同	business	ai	word
+kyouka	強化	business	ai	word
+kyousai	共済	business	ai	word
+kyouyuu	共有	business	ai	word
+kyuukai	休会	business	ai	word
+keiyaku	契約	business	ai	word
+keiyakusho	契約書	business	ai	word
+keiji	刑事	business	ai	word
+hourei	法令	business	ai	word
+houritsu	法律	business	ai	word
+houtei	法定	business	ai	word
+hosoku	補足	business	ai	word
+hoshou	補償	business	ai	word
+hosho	保障	business	ai	word
+meishou	名称	business	ai	word
+meimei	命名	business	ai	word
+yakushoku	役職	business	ai	word
+yakuin	役印	business	ai	word
+yusou	輸送	business	ai	word
+yuusou	郵送	business	ai	word
+rireki	履歴	business	ai	word
+rirekisho	履歴書	business	ai	word
+rinji	臨時	business	ai	word
+risshou	立証	business	ai	word
+rippou	立法	business	ai	word
+yosan	予算	business	ai	word
+saitei	裁定	business	ai	word
+shikyuu	支給	business	ai	word
+sato	佐藤	person	ai	word
+tanaka	田中	person	ai	word
+suzuki	鈴木	person	ai	word
+takahashi	高橋	person	ai	word
+ito	伊藤	person	ai	word
+watanabe	渡辺	person	ai	word
+yamamoto	山本	person	ai	word
+nakamura	中村	person	ai	word
+kobayashi	小林	person	ai	word
+kato	加藤	person	ai	word
+yoshida	吉田	person	ai	word
+yamada	山田	person	ai	word
+sasaki	佐々木	person	ai	word
+matsumoto	松本	person	ai	word
+inoue	井上	person	ai	word
+kimura	木村	person	ai	word
+shimizu	清水	person	ai	word
+hayashi	林	person	ai	word
+mori	森	person	ai	word
+abe	阿部	person	ai	word
+ikeda	池田	person	ai	word
+hashimoto	橋本	person	ai	word
+ogawa	小川	person	ai	word
+fujiwara	藤原	person	ai	word
+maeda	前田	person	ai	word
+okada	岡田	person	ai	word
+endo	遠藤	person	ai	word
+aoki	青木	person	ai	word
+sakai	酒井	person	ai	word
+takeuchi	竹内	person	ai	word
+nishimura	西村	person	ai	word
+fujita	藤田	person	ai	word
+okamoto	岡本	person	ai	word
+hasegawa	長谷川	person	ai	word
+murakami	村上	person	ai	word
+kondo	近藤	person	ai	word
+kawamura	川村	person	ai	word
+takagi	高木	person	ai	word
+ono	小野	person	ai	word
+uchida	内田	person	ai	word
+ishii	石井	person	ai	word
+hiraoka	平岡	person	ai	word
+kurosawa	黒澤	person	ai	word
+sakurai	桜井	person	ai	word
+matsushita	松下	person	ai	word
+takashi	隆	person	ai	word
+takeshi	武	person	ai	word
+shinji	信二	person	ai	word
+keita	圭太	person	ai	word
+ryosuke	良介	person	ai	word
+shota	翔太	person	ai	word
+yuto	悠斗	person	ai	word
+akira	明	person	ai	word
+tsuyoshi	剛	person	ai	word
+ikuko	郁子	person	ai	word
+sayuri	沙織	person	ai	word
+hideki	秀樹	person	ai	word
+nobuko	信子	person	ai	word
+yuriko	百合子	person	ai	word
+masako	正子	person	ai	word
+tomoko	知子	person	ai	word
+mitsuru	満	person	ai	word
+atsushi	淳	person	ai	word
+hiroyuki	浩之	person	ai	word
+tsutomu	勤	person	ai	word
+kaoru	薫	person	ai	word
+osamu	修	person	ai	word
+susumu	進	person	ai	word
+kazuo	一雄	person	ai	word
+minoru	実	person	ai	word
+tokyo	東京	place	ai	word
+osaka	大阪	place	ai	word
+kyoto	京都	place	ai	word
+nagoya	名古屋	place	ai	word
+yokohama	横浜	place	ai	word
+kobe	神戸	place	ai	word
+sendai	仙台	place	ai	word
+hiroshima	広島	place	ai	word
+fukuoka	福岡	place	ai	word
+sapporo	札幌	place	ai	word
+niigata	新潟	place	ai	word
+nagano	長野	place	ai	word
+kanazawa	金沢	place	ai	word
+shizuoka	静岡	place	ai	word
+toyama	富山	place	ai	word
+gifu	岐阜	place	ai	word
+kochi	高知	place	ai	word
+matsuyama	松山	place	ai	word
+takamatsu	高松	place	ai	word
+tokushima	徳島	place	ai	word
+saga	佐賀	place	ai	word
+oita	大分	place	ai	word
+miyagi	宮城	place	ai	word
+aomori	青森	place	ai	word
+iwate	岩手	place	ai	word
+akita	秋田	place	ai	word
+yamagata	山形	place	ai	word
+fukushima	福島	place	ai	word
+ibaraki	茨城	place	ai	word
+tochigi	栃木	place	ai	word
+gunma	群馬	place	ai	word
+saitama	埼玉	place	ai	word
+chiba	千葉	place	ai	word
+kanagawa	神奈川	place	ai	word
+nara	奈良	place	ai	word
+wakayama	和歌山	place	ai	word
+tottori	鳥取	place	ai	word
+shimane	島根	place	ai	word
+kagawa	香川	place	ai	word
+ehime	愛媛	place	ai	word
+kumamoto	熊本	place	ai	word
+nagasaki	長崎	place	ai	word
+kagoshima	鹿児島	place	ai	word
+okinawa	沖縄	place	ai	word
+hokkaido	北海道	place	ai	word
+atsugi	厚木	place	ai	word
+chichibu	秩父	place	ai	word
+tsuruga	敦賀	place	ai	word
+kakogawa	加古川	place	ai	word
+setagaya	世田谷	place	ai	word
+shinjuku	新宿	place	ai	word
+shibuya	渋谷	place	ai	word
+minato	港	place	ai	word
+itabashi	板橋	place	ai	word
+nerima	練馬	place	ai	word
+adachi	足立	place	ai	word
+koto	江東	place	ai	word
+tamagawa	多摩川	place	ai	word
+oomachi	大町	place	ai	word
+yokosuka	横須賀	place	ai	word
+chofu	調布	place	ai	word
+fuchu	府中	place	ai	word
+machida	町田	place	ai	word
+hachioji	八王子	place	ai	word
+shirakawa	白河	place	ai	word
+arakawa	荒川	place	ai	word
+nakagawa	中川	place	ai	word
+kamikawa	上川	place	ai	word
+yamaguchi	山口	place	ai	word
+shonai	庄内	place	ai	word
+marunouchi	丸ノ内	address	ai	word
+nihonbashi	日本橋	address	ai	word
+ginza	銀座	address	ai	word
+shinbashi	新橋	address	ai	word
+roppongi	六本木	address	ai	word
+aoyama	青山	address	ai	word
+akasaka	赤坂	address	ai	word
+nagatacho	永田町	address	ai	word
+kasumigaseki	霞が関	address	ai	word
+tsukiji	築地	address	ai	word
+hamamatsucho	浜松町	address	ai	word
+takanawa	高輪	address	ai	word
+azabu	麻布	address	ai	word
+shirokane	白金	address	ai	word
+ebisu	恵比寿	address	ai	word
+nakameguro	中目黒	address	ai	word
+daikanyama	代官山	address	ai	word
+kiba	木場	address	ai	word
+toyosu	豊洲	address	ai	word
+ariake	有明	address	ai	word
+odaiba	台場	address	ai	word
+shiodome	汐留	address	ai	word
+ryogoku	両国	address	ai	word
+asakusa	浅草	address	ai	word
+ueno	上野	address	ai	word
+ikebukuro	池袋	address	ai	word
+sugamo	巣鴨	address	ai	word
+komaba	駒場	address	ai	word
+gotanda	五反田	address	ai	word
+osaki	大崎	address	ai	word
+shinagawa	品川	address	ai	word
+meguro	目黒	address	ai	word
+nakano	中野	address	ai	word
+kichijoji	吉祥寺	address	ai	word
+koenji	高円寺	address	ai	word
+asagaya	阿佐谷	address	ai	word
+ogikubo	荻窪	address	ai	word
+kugayama	久我山	address	ai	word
+fujimi	富士見	address	ai	word
+iwamotomachi	岩本町	address	ai	word
+kanda	神田	address	ai	word
+jinbocho	神保町	address	ai	word
+suidobashi	水道橋	address	ai	word
+yushima	湯島	address	ai	word
+hakusan	白山	address	ai	word
+sekiguchi	関口	address	ai	word
+zoshigaya	雑司が谷	address	ai	word
+komagome	駒込	address	ai	word
+tabata	田端	address	ai	word
+kuramae	蔵前	address	ai	word
+yayoi	弥生	address	ai	word
+nishishinjuku	西新宿	address	ai	word
+nishiazabu	西麻布	address	ai	word
+minamiaoyama	南青山	address	ai	word
+kitashinagawa	北品川	address	ai	word
+higashigotanda	東五反田	address	ai	word
+konan	港南	address	ai	word
+higashishinagawa	東品川	address	ai	word
+shinkoiwa	新小岩	address	ai	word
+higashiueno	東上野	address	ai	word
+tabemashou	食べましょう	inflected	ai	word
+yomimasen	読みません	inflected	ai	word
+kakimashita	書きました	inflected	ai	word
+hanashimasu	話します	inflected	ai	word
+kikimasendeshita	聞きませんでした	inflected	ai	word
+kikimasen	聞きません	inflected	ai	word
+oshiete	教えて	inflected	ai	word
+tsukaimasu	使います	inflected	ai	word
+tsukatte	使って	inflected	ai	word
+tsukatta	使った	inflected	ai	word
+tsukawanai	使わない	inflected	ai	word
+tsukaeru	使える	inflected	ai	word
+tsukawareta	使われた	inflected	ai	word
+tsukaeremasen	使えません	inflected	ai	word
+yurusaremasen	許されません	inflected	ai	word
+yurushimasu	許します	inflected	ai	word
+kangaemashita	考えました	inflected	ai	word
+kangaenai	考えない	inflected	ai	word
+omotta	思った	inflected	ai	word
+omoimasen	思いません	inflected	ai	word
+shitteimasu	知っています	inflected	ai	word
+shiranai	知らない	inflected	ai	word
+miemasu	見えます	inflected	ai	word
+mirareta	見られた	inflected	ai	word
+mirarenai	見られない	inflected	ai	word
+motteiru	持っている	inflected	ai	word
+motteita	持っていた	inflected	ai	word
+mochimashou	持ちましょう	inflected	ai	word
+taberarenai	食べられない	inflected	ai	word
+tabeyou	食べよう	inflected	ai	word
+ikou	行こう	inflected	ai	word
+ikimasu	行きます	inflected	ai	word
+ikitai	行きたい	inflected	ai	word
+okonawareta	行われた	inflected	ai	word
+hataraita	働いた	inflected	ai	word
+ugokasenai	動かせない	inflected	ai	word
+ugokanai	動かない	inflected	ai	word
+ugokashita	動かした	inflected	ai	word
+ugokanu	動かぬ	inflected	ai	word
+kiite	聞いて	inflected	ai	word
+kikanai	聞かない	inflected	ai	word
+kikoeru	聞こえる	inflected	ai	word
+kikazu	聞かず	inflected	ai	word
+tabetai	食べたい	inflected	ai	word
+tabetakunai	食べたくない	inflected	ai	word
+nometai	飲みたい	inflected	ai	word
+nomasen	飲みません	inflected	ai	word
+nonde	飲んで	inflected	ai	word
+nomanai	飲まない	inflected	ai	word
+yondara	呼んだら	inflected	ai	word
+yobareta	呼ばれた	inflected	ai	word
+yobimasen	呼びません	inflected	ai	word
+hanasenai	話せない	inflected	ai	word
+hanasou	話そう	inflected	ai	word
+kita	来た	inflected	ai	word
+konai	来ない	inflected	ai	word
+tsuzuketa	続けた	inflected	ai	word
+tsuzukenai	続けない	inflected	ai	word
+junbishita	準備した	inflected	ai	word
+chuumonshita	注文した	inflected	ai	word
+kousei	構成	homophone	ai	word
+kousei	生成	homophone	ai	word
+kousei	校正	homophone	ai	word
+kikan	期間	homophone	ai	word
+kikan	機関	homophone	ai	word
+kikan	季刊	homophone	ai	word
+kousen	光線	homophone	ai	word
+kousen	交戦	homophone	ai	word
+kousen	公選	homophone	ai	word
+koudou	行為	homophone	ai	word
+koudou	行動	homophone	ai	word
+koudou	講堂	homophone	ai	word
+koutou	高校	homophone	ai	word
+koutou	工党	homophone	ai	word
+koutou	江東	homophone	ai	word
+koubai	公売	homophone	ai	word
+koubai	交配	homophone	ai	word
+koubai	紅梅	homophone	ai	word
+kyoukai	境界	homophone	ai	word
+kyoukai	宗教	homophone	ai	word
+kyoukai	教界	homophone	ai	word
+kikou	紀行	homophone	ai	word
+kikou	気候	homophone	ai	word
+kikou	寄港	homophone	ai	word
+saishin	最新	homophone	ai	word
+saishin	再審	homophone	ai	word
+saishin	採信	homophone	ai	word
+seisan	生産	homophone	ai	word
+seisan	正算	homophone	ai	word
+seisan	性善	homophone	ai	word
+seisuu	整数	homophone	ai	word
+seisuu	正数	homophone	ai	word
+seisuu	成数	homophone	ai	word
+shikaku	資格	homophone	ai	word
+shikaku	視覚	homophone	ai	word
+shikaku	四角	homophone	ai	word
+kisei	規制	homophone	ai	word
+kisei	制定	homophone	ai	word
+kisei	既成	homophone	ai	word
+kinsei	金星	homophone	ai	word
+kinsei	禁制	homophone	ai	word
+kinsei	近世	homophone	ai	word
+kikaku	規格	homophone	ai	word
+kikaku	企画	homophone	ai	word
+kigyou	企業	homophone	ai	word
+kigyou	事業	homophone	ai	word
+kijutsu	技術	homophone	ai	word
+kijutsu	記述	homophone	ai	word
+kizai	素材	homophone	ai	word
+kizai	資材	homophone	ai	word
+kitai	期待	homophone	ai	word
+kitai	機体	homophone	ai	word
+kikoku	帰国	homophone	ai	word
+kikoku	貴国	homophone	ai	word
+kisha	記者	homophone	ai	word
+kisha	貴社	homophone	ai	word
+kiki	危機	homophone	ai	word
+kiki	機器	homophone	ai	word
+koubou	攻防	homophone	ai	word
+koubou	公法	homophone	ai	word
+kouka	効果	homophone	ai	word
+kouka	降下	homophone	ai	word
+koukan	交換	homophone	ai	word
+koukan	交歓	homophone	ai	word
+koubun	公文	homophone	ai	word
+koubun	構文	homophone	ai	word
+koubi	公費	homophone	ai	word
+koubi	交尾	homophone	ai	word
+koushu	加工	homophone	ai	word
+koushu	工種	homophone	ai	word
+koutai	交代	homophone	ai	word
+koutai	後退	homophone	ai	word
+kouyuu	共用	homophone	ai	word
+kouyuu	公有	homophone	ai	word
+kouyou	効用	homophone	ai	word
+kouyou	公用	homophone	ai	word
+kougaku	工学	homophone	ai	word
+kougaku	孝行	homophone	ai	word
+kougyou	鉱業	homophone	ai	word
+kougyou	興業	homophone	ai	word
+koukyou	公共	homophone	ai	word
+koukyou	交響	homophone	ai	word
+kouritsu	公立	homophone	ai	word
+kouritsu	効率	homophone	ai	word
+koushou	考察	homophone	ai	word
+koushou	公称	homophone	ai	word
+koushin	交信	homophone	ai	word
+koushin	興信	homophone	ai	word
+kousai	交際	homophone	ai	word
+kousai	公債	homophone	ai	word
+kousaku	工作	homophone	ai	word
+kousaku	耕作	homophone	ai	word
+kouzu	公図	homophone	ai	word
+kouzu	構図	homophone	ai	word
+koudai	拡大	homophone	ai	word
+koudai	高台	homophone	ai	word
+kinkou	近郊	homophone	ai	word
+kinkou	金融	homophone	ai	word
+kinou	機能	homophone	ai	word
+kinou	費用	homophone	ai	word
+seika	成果	homophone	ai	word
+seika	生花	homophone	ai	word
+seiji	行政	homophone	ai	word
+seiji	政事	homophone	ai	word
+seito	正統	homophone	ai	word
+seito	生徒	homophone	ai	word
+seisaku	制作	homophone	ai	word
+seisaku	製作	homophone	ai	word
+seido	制度	homophone	ai	word
+seido	精度	homophone	ai	word
+zeisei	税制	homophone	ai	word
+zeisei	情勢	homophone	ai	word
+zouka	増加	homophone	ai	word
+zouka	造花	homophone	ai	word
+saiken	再建	homophone	ai	word
+saiken	債権	homophone	ai	word
+saikou	最高	homophone	ai	word
+saikou	再興	homophone	ai	word
+sainou	才能	homophone	ai	word
+sainou	菜種	homophone	ai	word
+saiki	再起	homophone	ai	word
+saiki	再帰	homophone	ai	word
+saisho	最初	homophone	ai	word
+saisho	最低	homophone	ai	word
+shidou	指導	homophone	ai	word
+shidou	始動	homophone	ai	word
+shikai	視界	homophone	ai	word
+shikai	死海	homophone	ai	word
+shikou	思考	homophone	ai	word
+shikou	試行	homophone	ai	word
+shiji	指示	homophone	ai	word
+shiji	支持	homophone	ai	word
+shitei	指定	homophone	ai	word
+shitei	私邸	homophone	ai	word
+shouhin	商品	homophone	ai	word
+shouhin	奨品	homophone	ai	word
+hoken	保険	homophone	ai	word
+hoken	保健	homophone	ai	word
+housou	包装	homophone	ai	word
+housou	法相	homophone	ai	word
+senkyuuhyakunijyuunen	1920年	numeric-date	ai	word
+senkyuuhyakunanjyuunen	1990年	numeric-date	ai	word
+senkyuunijyuunennen	2000年	numeric-date	ai	word
+hyakunen	100年	numeric-date	ai	word
+juunen	10年	numeric-date	ai	word
+reissannen	令和3年	numeric-date	ai	word
+reiwa rokunen	令和6年	numeric-date	ai	word
+heiseijuunen	平成10年	numeric-date	ai	word
+ichigatsu	1月	numeric-date	ai	word
+nigatsu	2月	numeric-date	ai	word
+sangatsu	3月	numeric-date	ai	word
+shigatsu	4月	numeric-date	ai	word
+gogatsu	5月	numeric-date	ai	word
+rokugatsu	6月	numeric-date	ai	word
+shichigatsu	7月	numeric-date	ai	word
+hachigatsu	8月	numeric-date	ai	word
+kugatsu	9月	numeric-date	ai	word
+juugatsu	10月	numeric-date	ai	word
+juunigatsu	12月	numeric-date	ai	word
+tsuitachi	1日	numeric-date	ai	word
+futsuka	2日	numeric-date	ai	word
+mikka	3日	numeric-date	ai	word
+nanoka	7日	numeric-date	ai	word
+kokonoka	9日	numeric-date	ai	word
+toonoka	10日	numeric-date	ai	word
+hatsuka	20日	numeric-date	ai	word
+hatachi	20歳	numeric-date	ai	word
+shichiji	7時	numeric-date	ai	word
+kuujihan	9時半	numeric-date	ai	word
+hitori	1人	numeric-date	ai	word
+futari	2人	numeric-date	ai	word
+ichimai	1枚	numeric-date	ai	word
+sanmai	3枚	numeric-date	ai	word
+nikai	2階	numeric-date	ai	word
+chouka	10階	numeric-date	ai	word
+nanahiki	7匹	numeric-date	ai	word
+gojikan	5時間	numeric-date	ai	word
+nifunkan	2分間	numeric-date	ai	word
+sankagetsu	3か月	numeric-date	ai	word
+isshuukan	1週間	numeric-date	ai	word
+sanju nichi kan	30日間	numeric-date	ai	word
+ichimanen	1万円	numeric-date	ai	word
+gojumannen	50万円	numeric-date	ai	word
+hyakumannen	100万円	numeric-date	ai	word
+ichiokuen	1億円	numeric-date	ai	word
+sanbyakkaman	300万	numeric-date	ai	word
+go-juppun	50分	numeric-date	ai	word
+goji-mae	5時前	numeric-date	ai	word
+2024nen	2024年	numeric-date	ai	word
+2025nen	2025年	numeric-date	ai	word
+2026nen	2026年	numeric-date	ai	word
+2001nen	2001年	numeric-date	ai	word
+1964nen	1964年	numeric-date	ai	word
+1923nen	1923年	numeric-date	ai	word
+1868nen	1868年	numeric-date	ai	word
+2020nen	2020年	numeric-date	ai	word
+2011nen	2011年	numeric-date	ai	word
+2008nen	2008年	numeric-date	ai	word
+1989nen	1989年	numeric-date	ai	word
+1972nen	1972年	numeric-date	ai	word
+1945nen	1945年	numeric-date	ai	word
+1000nen	1000年	numeric-date	ai	word
+2025nen4gatsu1nichi	2025年4月1日	numeric-date	ai	word
+12gatsu25nichi	12月25日	numeric-date	ai	word
+2gatsu29nichi	2月29日	numeric-date	ai	word
+8gatsu15nichi	8月15日	numeric-date	ai	word
+11gatsu3nichi	11月3日	numeric-date	ai	word
+6gatsu1nichi	6月1日	numeric-date	ai	word
+2026nen10gatsu1nichi	2026年10月1日	numeric-date	ai	word
+1gatsu1nichi	1月1日	numeric-date	ai	word
+3nichi	3日	numeric-date	ai	word
+15nichi	15日	numeric-date	ai	word
+23nichi	23日	numeric-date	ai	word
+1ji	1時	numeric-date	ai	word
+6ji	6時	numeric-date	ai	word
+10ji	10時	numeric-date	ai	word
+13ji	13時	numeric-date	ai	word
+18ji30fun	18時30分	numeric-date	ai	word
+7jihan	7時半	numeric-date	ai	word
+12jigohan	12時30分	numeric-date	ai	word
+3ji	3時	numeric-date	ai	word
+24jikan	24時間	numeric-date	ai	word
+5fun	5分	numeric-date	ai	word
+90byou	90秒	numeric-date	ai	word
+3kagetsu	3か月	numeric-date	ai	word
+50pachimento	50パーセント	numeric-date	ai	word
+25pachimento	25パーセント	numeric-date	ai	word
+500en	500円	numeric-date	ai	word
+100en	100円	numeric-date	ai	word
+800en	800円	numeric-date	ai	word
+3000en	3000円	numeric-date	ai	word
+5000en	5000円	numeric-date	ai	word
+2manen	2万円	numeric-date	ai	word
+20manen	20万円	numeric-date	ai	word
+3nin	3人	numeric-date	ai	word
+8nin	8人	numeric-date	ai	word
+100nin	100人	numeric-date	ai	word
+1000nin	1000人	numeric-date	ai	word
+3mai	3枚	numeric-date	ai	word
+5hon	5本	numeric-date	ai	word
+2000ta	2000個	numeric-date	ai	word
+10000ta	10000個	numeric-date	ai	word
+200kai	200回	numeric-date	ai	word
+15kai	15回	numeric-date	ai	word
+4kai	4階	numeric-date	ai	word
+8kai	8階	numeric-date	ai	word
+100manen	100万円	numeric-date	ai	word
+1000manen	1000万円	numeric-date	ai	word
+5000manen	5000万円	numeric-date	ai	word
+4nichi	4日	numeric-date	ai	word
+ai	AI	mixed-ascii	ai	word
+aigijutsu	AI技術	mixed-ascii	ai	word
+aitoreningu	AIトレーニング	mixed-ascii	ai	word
+aiti	IT	mixed-ascii	ai	word
+piishii	PC	mixed-ascii	ai	word
+apisekkei	API設計	mixed-ascii	ai	word
+apikeiyaku	API契約	mixed-ascii	ai	word
+eruseru	Excel	mixed-ascii	ai	word
+waadodokyumento	Word文書	mixed-ascii	ai	word
+pauerpointo	PowerPoint	mixed-ascii	ai	word
+autorukku	Outlook	mixed-ascii	ai	word
+jimeeru	Gmail	mixed-ascii	ai	word
+surakku	Slack	mixed-ascii	ai	word
+zuumu	Zoom	mixed-ascii	ai	word
+chiimuzu	Teams	mixed-ascii	ai	word
+gittohabu	GitHub	mixed-ascii	ai	word
+riinakusu	Linux	mixed-ascii	ai	word
+iosappu	iOSアプリ	mixed-ascii	ai	word
+andoido	Android	mixed-ascii	ai	word
+aifon	iPhone	mixed-ascii	ai	word
+appuru	Apple	mixed-ascii	ai	word
+guuguru	Google	mixed-ascii	ai	word
+amazon	Amazon	mixed-ascii	ai	word
+yutubu	YouTube	mixed-ascii	ai	word
+esuenuesu	SNS	mixed-ascii	ai	word
+insutaguramu	Instagram	mixed-ascii	ai	word
+giputi	GPT	mixed-ascii	ai	word
+chatogiputi	ChatGPT	mixed-ascii	ai	word
+erueruemaru	LLM	mixed-ascii	ai	word
+emuaru	ML	mixed-ascii	ai	word
+diiikusu	DX	mixed-ascii	ai	word
+aiaooti	IoT	mixed-ascii	ai	word
+buipien	VPN	mixed-ascii	ai	word
+waifai	Wi-Fi	mixed-ascii	ai	word
+ranneru	LANケーブル	mixed-ascii	ai	word
+yuuesubii	USB	mixed-ascii	ai	word
+esuesudii	SSD	mixed-ascii	ai	word
+shiipiiyuu	CPU	mixed-ascii	ai	word
+jiiipiyuu	GPU	mixed-ascii	ai	word
+ooes	OS	mixed-ascii	ai	word
+kyuuarukoodu	QRコード	mixed-ascii	ai	word
+yuaruaru	URL	mixed-ascii	ai	word
+eichiteiummaru	HTML	mixed-ascii	ai	word
+shiesuesu	CSS	mixed-ascii	ai	word
+javasukuriputo	JavaScript	mixed-ascii	ai	word
+paison	Python	mixed-ascii	ai	word
+jaba	Java	mixed-ascii	ai	word
+rubii	Ruby	mixed-ascii	ai	word
+dokkaa	Docker	mixed-ascii	ai	word
+kuberunettesu	Kubernetes	mixed-ascii	ai	word
+saasu	SaaS	mixed-ascii	ai	word
+biitobito	BtoB	mixed-ascii	ai	word
+biitobisii	BtoC	mixed-ascii	ai	word
+keipiiai	KPI	mixed-ascii	ai	word
+arooai	ROI	mixed-ascii	ai	word
+piiemu	PM	mixed-ascii	ai	word
+shieoo	CEO	mixed-ascii	ai	word
+enefushii	NFC	mixed-ascii	ai	word
+buruutuusu	Bluetooth	mixed-ascii	ai	word
+shiidiienu	CDN	mixed-ascii	ai	word
+dienuesu	DNS	mixed-ascii	ai	word
+eichiteepii	HTTP	mixed-ascii	ai	word
+eichiteepiiesu	HTTPS	mixed-ascii	ai	word
+shiiarui	CLI	mixed-ascii	ai	word
+guui	GUI	mixed-ascii	ai	word
+esudikee	SDK	mixed-ascii	ai	word
+aidii	IDE	mixed-ascii	ai	word
+shiaruemu	CRM	mixed-ascii	ai	word
+kyaddo	CAD	mixed-ascii	ai	word
+buiaruu	VR	mixed-ascii	ai	word
+buiarugeemu	VRゲーム	mixed-ascii	ai	word
+iishii	EC	mixed-ascii	ai	word
+shiemuesu	CMS	mixed-ascii	ai	word
+efueekyuu	FAQ	mixed-ascii	ai	word
+piiaru	PR	mixed-ascii	ai	word
+aipii	IP	mixed-ascii	ai	word
+aipiidoresu	IPアドレス	mixed-ascii	ai	word
+aidi	ID	mixed-ascii	ai	word
+pin	PIN	mixed-ascii	ai	word
+piibui	PV	mixed-ascii	ai	word
+tessokukaizen		unknown	ai	word
+sokubaikudokai		unknown	ai	word
+mukichoueki		unknown	ai	word
+yuukiikashobun		unknown	ai	word
+zesshoukou		unknown	ai	word
+kesshoukougaku		unknown	ai	word
+hakushouryou		unknown	ai	word
+higaisyoutai		unknown	ai	word
+senkeikaihou		unknown	ai	word
+kaisekibyougaku		unknown	ai	word
+shinkuuchoubousoku		unknown	ai	word
+seijouhoukousei		unknown	ai	word
+urakamibunseki		unknown	ai	word
+kousokushitsuryou		unknown	ai	word
+moujyouzai		unknown	ai	word
+onsokugengaku		unknown	ai	word
+sousuigengaku		unknown	ai	word
+seibutsushinpan		unknown	ai	word
+jinruikeisougaku		unknown	ai	word
+isenbutsurigaku		unknown	ai	word
+shinkuuchouyaku		unknown	ai	word
+shikaihougaku		unknown	ai	word
+chihosouseigaku		unknown	ai	word
+sekaininshouron		unknown	ai	word
+gendaishihyougaku		unknown	ai	word
+kokusaimiryaku		unknown	ai	word
+kikiipuseisakuron		unknown	ai	word
+sangyoushinron		unknown	ai	word
+keieishindan		unknown	ai	word
+shakaizouyou		unknown	ai	word
+kinyuuikikenbetsu		unknown	ai	word
+keieichoushokuka		unknown	ai	word
+shinkouhougaku		unknown	ai	word
+koutsuubousokuairyaku		unknown	ai	word
+tenbounenkai		unknown	ai	word
+shiroganezawa		unknown	ai	word
+ayumigaoka		unknown	ai	word
+yumesakigaoka		unknown	ai	word
+kuroganebou		unknown	ai	word
+hoshifurin		unknown	ai	word
+kazehayashi		unknown	ai	word
+mizuumijou		unknown	ai	word
+tsukikagekou		unknown	ai	word
+higuremachi		unknown	ai	word
+sagirimachi		unknown	ai	word
+konoyohama		unknown	ai	word
+shiranehama		unknown	ai	word
+kuroganehana		unknown	ai	word
+yukishiro		unknown	ai	word
+kawayuuhime		unknown	ai	word
+minazukinoayakashi		unknown	ai	word
+akatsukinokyoukai		unknown	ai	word
+jinzoujigoku		unknown	ai	word
+hoshinotsurugi		unknown	ai	word
+yamakajin		unknown	ai	word
+mujinzadan		unknown	ai	word
+ossu		unknown	ai	word
+sankyuu		unknown	ai	word
+choberiba		unknown	ai	word
+chauru		unknown	ai	word
+namaha		unknown	ai	word
+otoimo		unknown	ai	word
+zerode		unknown	ai	word
+supottoraito		unknown	ai	word
+taimumoriningu		unknown	ai	word
+mofumofu		unknown	ai	word
+bucchaake		unknown	ai	word
+nemutaku		unknown	ai	word
+nukagachi		unknown	ai	word
+pochigari		unknown	ai	word
+ageage		unknown	ai	word
+unpachi		unknown	ai	word
+sanzokugokkou		unknown	ai	word
+sumaatorenzu		unknown	ai	word
+kuraudoshin		unknown	ai	word
+mobairaibu		unknown	ai	word
+gurasanfatto		unknown	ai	word
+paporaringu		unknown	ai	word
+birchito		unknown	ai	word
+supooreeto		unknown	ai	word
+chikkuappu		unknown	ai	word
+appukake		unknown	ai	word
+kamentoseru		unknown	ai	word
+shadoupurofai		unknown	ai	word
+birchitto		unknown	ai	word
+chouzetsukigou		unknown	ai	word
+mukaisekigaku		unknown	ai	word
+yuusekidairon		unknown	ai	word
+wakuseiboueki		unknown	ai	word
+kougatsuryou		unknown	ai	word
+seizokugaku		unknown	ai	word
+sankakubousoku		unknown	ai	word
+hikoukairoumu		unknown	ai	word
+chijoukikai		unknown	ai	word
+kabekanade		unknown	ai	word
+tsukemonokai		unknown	ai	word
+yuigonseikatsu		unknown	ai	word
+taigaimiryou		unknown	ai	word
+shokubaimoqiroku		unknown	ai	word
+zangyoukyouiku		unknown	ai	word
+chiezeroka		unknown	ai	word
+tekioukika		unknown	ai	word
+seikatsushinbunsho		unknown	ai	word
+jinmeiryou		unknown	ai	word
+jikohakusho		unknown	ai	word
+fuzokuron		unknown	ai	word
+gendaijinmeigaku		unknown	ai	word
+sangyoujinmeigaku		unknown	ai	word
+eegocchouin		unknown	ai	word
+kizukuraisankei		unknown	ai	word
+ohayou gozaimasu	おはようございます	sentence	ai	sentence
+konnichiwa	こんにちは	sentence	ai	sentence
+konbanwa	こんばんは	sentence	ai	sentence
+oyasumi nasai	おやすみなさい	sentence	ai	sentence
+arigatou gozaimasu	ありがとうございます	sentence	ai	sentence
+doumo arigatou gozaimasu	どうもありがとうございます	sentence	ai	sentence
+sumimasen	すみません	sentence	ai	sentence
+gomen nasai	ごめんなさい	sentence	ai	sentence
+shitsurei shimasu	失礼します	sentence	ai	sentence
+otsukaresama desu	お疲れ様です	sentence	ai	sentence
+oyasumisama desu	お疲れ様でした	sentence	ai	sentence
+yoroshiku onegaishimasu	よろしくお願いします	sentence	ai	sentence
+mou ichido onegaishimasu	もう一度お願いします	sentence	ai	sentence
+irasshaimase	いらっしゃいませ	sentence	ai	sentence
+itadakimasu	いただきます	sentence	ai	sentence
+gochisousama deshita	ごちそうさまでした	sentence	ai	sentence
+okyakusama irasshaimashita ka	お客様いらっしゃいましたか	sentence	ai	sentence
+hai wakarimashita	はいわかりました	sentence	ai	sentence
+iie daijoubu desu	いいえ大丈夫です	sentence	ai	sentence
+chotto matte kudasai	ちょっと待ってください	sentence	ai	sentence
+mou sukoshi hayaku onegaishimasu	もう少し早くお願いします	sentence	ai	sentence
+kyou wa atsui desu ne	今日は暑いですね	sentence	ai	sentence
+ashita wa ame ga furi sou desu	明日は雨が降りそうです	sentence	ai	sentence
+kinou wa samukatta desu	昨日は寒かったです	sentence	ai	sentence
+ima nanji desu ne	今何時ですか	sentence	ai	sentence
+toire wa doko desu ka	トイレはどこですか	sentence	ai	sentence
+eki made aruite donogurai desu ka	駅まで歩いてどれぐらいですか	sentence	ai	sentence
+kore wa ikura desu ka	これはいくらですか	sentence	ai	sentence
+sukoshi ookiku shite kudasai	少し大きくしてください	sentence	ai	sentence
+hisaburi desu ne	お久しぶりですね	sentence	ai	sentence
+ogenki desu ka	お元気ですか	sentence	ai	sentence
+omatase shimashita	お待たせしました	sentence	ai	sentence
+mou kaeremasu	もう帰ります	sentence	ai	sentence
+mata ashita	また明日	sentence	ai	sentence
+ki o tsukete kaette kudasai	気をつけて帰ってください	sentence	ai	sentence
+gijutsuka meeting ga arimasu	技術者会議があります	sentence	ai	sentence
+honjitsu wa osewa ni narimashita	本日はお世話になりました	sentence	ai	sentence
+shitsurei itashimasu	失礼いたします	sentence	ai	sentence
+moushiwake arimasen ga sukoshi omatase itashimasu	申し訳ありませんが少しお待たせいたします	sentence	ai	sentence
+go kakunin no ue go renraku kudasai	ご確認の上ご連絡ください	sentence	ai	sentence
+kono mondai ni tsuite fukaku tougi shitai to omoimasu	この問題について深く議論したいと思います	sentence	ai	sentence
+kinyoubi no sankiji kara kaigi ni hairimasu	金曜日の3時から会議に入ります	sentence	ai	sentence
+yotei wo issyuukan mae made ni teishutsu onegaishimasu	予定を1週間前までに提出お願いします	sentence	ai	sentence
+shiryou wa mail de okurimasu	資料はメールで送ります	sentence	ai	sentence
+go renraku arigatou gozaimasu	ご連絡ありがとうございます	sentence	ai	sentence
+mata no ochiai wo tanoshimi ni shite orimasu	またのお会いを楽しみにしております	sentence	ai	sentence
+yoroshiku onegai itashimasu	よろしくお願いいたします	sentence	ai	sentence
+mou yukkuri yasunde kudasai	もうゆっくり休んでください	sentence	ai	sentence
+kyou no kaigi wa hachiji desu	今日の会議は8時です	sentence	ai	sentence
+denshi seikyusho wo soufu itashimashita	電子請求書を送付いたしました	sentence	ai	sentence
+mou shoushou ojiikan wo itadakemasu ka	もう少々お時間をいただけますか	sentence	ai	sentence
+wakaranai koto ga arimashitara nan demo kiite kudasai	わからないことがありましたら何でも聞いてください	sentence	ai	sentence
+mata onegai shimasu	またお願いします	sentence	ai	sentence
+shitsurei desu ga onamae wo ukagaemasu ka	失礼ですがお名前を伺えますか	sentence	ai	sentence
+ima osaka ni sunde imasu	今大阪に住んでいます	sentence	ai	sentence
+denwa bangou wo oshiete kudasai	電話番号を教えてください	sentence	ai	sentence
+maido osewa ni natte orimasu	いつもお世話になっております	sentence	ai	sentence
+kyou wa fuufu de dekakemashou	今日は夫婦で出かけましょう	sentence	ai	sentence
+chuushoku wa nan ga ii deshou ka	昼食は何がよいでしょうか	sentence	ai	sentence
+mou ippai yoroshii desu ka	もう一杯よろしいですか	sentence	ai	sentence
+kono hon yomuyasui desu yo	この本読みやすいですよ	sentence	ai	sentence
+ashita asagohan wo tabe ni ikimasen ka	明日朝ご飯を食べに行きませんか	sentence	ai	sentence
+denki wo tsukeru no wasurenaide kudasai	電気をつけるの忘れないでください	sentence	ai	sentence
+gomi wa kyou no asa dashite kudasai	ゴミは今日の朝出してください	sentence	ai	sentence
+mou kaetta hazu desu yo	もう帰ったはずですよ	sentence	ai	sentence
+mou ashita ni shite kudasai	もう明日にしてください	sentence	ai	sentence
+kinchou shite imasu ga ganbarimasu	緊張していますが頑張ります	sentence	ai	sentence
+kondo tomodachi to ryokou ni ikitai desu	今度友達と旅行に行きたいです	sentence	ai	sentence
+ano mise no keeki wa honto ni oishii yo	あの店のケーキは本当においしいよ	sentence	ai	sentence
+doushite henji ga konai no deshou ka	どうして返事が来ないのでしょうか	sentence	ai	sentence
+mou ichido dake jikken wo kurikaeshimasu	もう一度だけ実験を繰り返します	sentence	ai	sentence
+basyo wa zutto tooku ni arimashita	場所はずっと遠くにありました	sentence	ai	sentence
+ano hi no koto wo mada oboete imasu	あの日のことをまだ覚えています	sentence	ai	sentence
+ima no hanashi to onaji desu ka	今の話と同じですか	sentence	ai	sentence
+demo chotto fuan wa arimasu	でもちょっと不安があります	sentence	ai	sentence
+mou mukou wa shitte iru to omoimasu	もう向こうは知っていると思います	sentence	ai	sentence
+kinou made dekinakatta koto ga kyou dekimasu	昨日までできなかったことが今日できます	sentence	ai	sentence
+mou sukoshi jikan ga hoshii desu	もう少し時間がほしいです	sentence	ai	sentence
+jiko shoukai wo ippunkan de onegaishimasu	自己紹介を1分間でお願いします	sentence	ai	sentence
+mou kono koto wa shoumen kara hanashou to omoimasu	もうこのことは正面から話そうと思います	sentence	ai	sentence
+ima no hanashi wa ukeireraremasen	今の話は受け入れられません	sentence	ai	sentence
+demo kore ga saigo no kikai kamo shiremasen	でもこれが最後の機会かもしれません	sentence	ai	sentence
+mata onaji koto wo shite shimaimashita	また同じことをしてしまった	sentence	ai	sentence
+douka tasukete kudasai	どうか助けてください	sentence	ai	sentence
+mou ichido jiko shoukai wo sasete itadakemasu ka	もう一度自己紹介をさせていただきますか	sentence	ai	sentence
+kyou kara asa no unsou wo hajimemashita	今日から朝の運動を始めました	sentence	ai	sentence
+ashita wa tomodachi to eiga wo mi ni ikimasu	明日は友達と映画を見に行きます	sentence	ai	sentence
+kyou wa taifuu ga kite ita node ie ni imashita	今日は台風が来ていたので家にいました	sentence	ai	sentence
+densha ga okureta node gijutsuka meeting ni maniomasen deshita	電車が遅れたので技術者会議に間に合いませんでした	sentence	ai	sentence
+saikin yoku nemurenai hi ga tsuzuite imasu	最近よく眠れない日が続いています	sentence	ai	sentence
+kono machi ni sunde kara mou sannen ni narimasu	この町に住んでからもう3年になります	sentence	ai	sentence
+ryokou biyori de ureshii koto ni tenki ga ii desu	旅行日和で嬉しい事に天気がいいです	sentence	ai	sentence
+mou ichido kaimono ni kaerou to omoimasu	もう一度買い物に帰ろうと思います	sentence	ai	sentence
+mou shitte ita hazu datta no ni wasurete shimaimashita	もう知っていたはずなのに忘れてしまいました	sentence	ai	sentence
+mou kaeritai no ni shigoto ga takusan arimasu	もう帰りたいのに仕事がたくさんあります	sentence	ai	sentence
+ashita wa shichiji ni demashou	明日は7時に出ましょう	sentence	ai	sentence
+kinou wa tomodachi ni ai ni ikimashita	昨日は友達に会いに行きました	sentence	ai	sentence
+kokoro ga tsukarete iru toki wa yasumu koto ga taisetsu desu	心が疲れている時は休むことが大切です	sentence	ai	sentence
+ashita no kaigi no youjou wo okuri masu	明日の会議の要領を送ります	sentence	ai	sentence
+intabyuu wa kinchou shimasu ga yoroshiku onegaishimasu	インタビューは緊張しますがよろしくお願いします	sentence	ai	sentence

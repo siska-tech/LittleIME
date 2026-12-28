@@ -1,0 +1,13 @@
+[package]
+name = "ime-core"
+description = "Language-neutral, no_std / no_alloc IME core: errors, buffers, input actions, session state types."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[features]
+default = []
+
+[lints.rust]
+unsafe_code = "forbid"

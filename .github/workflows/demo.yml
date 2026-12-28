@@ -1,0 +1,56 @@
+# Builds the dictionaries and the demo from the pinned sources, tests them and
+# keeps the result as a download of this run. It does not publish anything.
+name: demo
+on:
+  workflow_dispatch:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: rustup toolchain install stable --profile minimal && rustup default stable
+      - run: rustup target add wasm32-unknown-unknown
+      - run: node tools/fetch_dictionary_sources.mjs
+      - run: node tools/build_dictionaries.mjs
+      - run: node tools/build_demo.mjs
+      - run: node tools/pack_release.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-files
+          path: target/release-files
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: demo
+          path: target/demo
+          include-hidden-files: true
+          if-no-files-found: error
+  test:
+    needs: build
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, firefox, webkit]
+        device: [desktop, phone]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/download-artifact@v4
+        with:
+          name: demo
+          path: target/demo
+      - run: npm install --no-audit --no-fund
+        working-directory: tests/demo
+      - run: npx playwright-core install --with-deps ${{ matrix.engine }}
+        working-directory: tests/demo
+      - run: node tests/demo/run.mjs ${{ matrix.engine }} ${{ matrix.device }}

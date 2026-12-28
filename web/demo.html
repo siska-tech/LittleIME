@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="%%LANG%%">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>%%TITLE%%</title>
+<meta name="description" content="%%t:description%%">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="%%STYLE%%">
+<body data-profile="%%PROFILE%%">
+<header>
+  <div class="top">
+    <h1>LittleIME</h1>
+    <nav class="languages" aria-label="%%t:languages%%">%%LANGUAGES%%</nav>
+  </div>
+  <p class="lead">%%t:lead%%</p>
+  <nav class="pages" aria-label="%%t:pages%%">%%PAGES%%</nav>
+</header>
+<main>
+  <section id="dictionary-box" aria-labelledby="dictionary-title">
+    <h2 id="dictionary-title">%%t:dictionary%%</h2>
+    <div class="bar" id="dictionaries" role="group" aria-labelledby="dictionary-title">
+      <button type="button" data-dictionary="lite" aria-pressed="false" disabled>%%t:lite%%</button>
+      <button type="button" data-dictionary="full" aria-pressed="false" disabled>%%t:full%%</button>
+    </div>
+    <p id="readiness" role="status">%%t:starting%%</p>
+    <div id="loading" hidden><progress id="progress" aria-label="%%t:progress%%" max="1" value="0"></progress> <span id="loaded"></span></div>
+    <button type="button" id="retry" hidden>%%t:retry%%</button>
+  </section>
+  <form id="writing" autocomplete="off"%%HIDE_WRITING%%>
+    <p id="keyboard-help">%%t:help%%</p>
+    <div class="bar" id="profiles" role="group" aria-label="%%t:mode%%">
+      <button type="button" data-mode="contextual" aria-pressed="true">%%t:kanji%%</button>
+      <button type="button" data-mode="hiragana" aria-pressed="false">%%t:hiragana%%</button>
+      <button type="button" data-mode="katakana" aria-pressed="false">%%t:katakana%%</button>
+      <button type="button" data-mode="ascii" aria-pressed="false">%%t:ascii%%</button>
+    </div>
+    <label for="message">%%t:text%%</label>
+    <textarea id="message" name="message" rows="6" data-ime-mode="contextual" data-ime-dictionary="default"%%ADVANCED%%
+      spellcheck="false" autocapitalize="off" autocorrect="off" aria-describedby="keyboard-help"></textarea>
+    <div class="bar" id="writing-actions">
+      <button type="button" id="convert">%%t:convert%%</button>
+      <button type="button" id="confirm">%%t:confirm%%</button>
+      <button type="button" id="cancel">%%t:cancel%%</button>
+      <button type="button" id="undo">%%t:undo%%</button>
+      <button type="button" id="clear">%%t:clear%%</button>
+      <button type="button" id="copy">%%t:copy%%</button>
+    </div>
+    <h2 id="examples-title">%%t:examples%%</h2>
+    <div class="bar" id="examples" role="group" aria-labelledby="examples-title">%%EXAMPLES%%</div>
+    <details id="kana-board">
+      <summary>%%t:board%%</summary>
+      <div class="bar" id="kana-keys"></div>
+    </details>
+    <details id="shortcuts">
+      <summary>%%t:shortcuts%%</summary>
+      %%SHORTCUTS%%
+    </details>
+  </form>
+  <form id="business" autocomplete="off"%%HIDE_BUSINESS%%>
+    <h2>%%t:business%%</h2>
+    <p>%%t:fiction%%</p>
+    <div class="form-grid">
+      <div><label for="customer-code">%%t:code%%</label><input id="customer-code" name="code" data-ime-mode="ascii" pattern="[A-Za-z0-9\-]+" maxlength="20" required></div>
+      <div><label for="customer">%%t:name%%</label><input id="customer" name="name" data-ime-mode="contextual" data-ime-dictionary="default" maxlength="60" required></div>
+      <div><label for="furigana">%%t:furigana%%</label><input id="furigana" name="furigana" data-ime-mode="katakana" pattern="[ァ-ヺー・\s]+" maxlength="60" required></div>
+      <div><label for="postal">%%t:postal%%</label><input id="postal" name="postal" data-ime-mode="numeric" inputmode="numeric" pattern="[0-9]{7}" maxlength="7" required></div>
+      <div><label for="address">%%t:address%%</label><input id="address" name="address" data-ime-mode="contextual" data-ime-dictionary="default" maxlength="120" required></div>
+      <div><label for="quantity">%%t:quantity%%</label><input id="quantity" name="quantity" data-ime-mode="numeric" inputmode="numeric" pattern="[0-9]{1,8}" maxlength="8" required></div>
+    </div>
+    <button type="submit">%%t:check%%</button> <output id="form-result" aria-live="polite"></output>
+  </form>
+  %%ABOUT%%
+</main>
+<footer>
+  <p>LittleIME %%VERSION%% · <a href="%%REPOSITORY%%">GitHub</a> · <a href="%%LICENSES%%">%%t:licenses%%</a></p>
+</footer>
+<script id="ime-assets" type="application/json">%%ASSETS%%</script>
+<script id="ime-messages" type="application/json">%%MESSAGES%%</script>
+<script>%%EARLY%%</script>
+<script type="module" src="%%SCRIPT%%"></script>
+</html>

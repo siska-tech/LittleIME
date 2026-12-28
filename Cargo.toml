@@ -1,0 +1,32 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/ime-core",
+    "crates/ime-dict",
+    "crates/ime-ja",
+    "crates/ime-builder",
+    "crates/ime-cli",
+    "crates/ime-eval",
+    "crates/ime-wasm",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+ime-core = { path = "crates/ime-core", default-features = false }
+ime-dict = { path = "crates/ime-dict", default-features = false }
+ime-ja = { path = "crates/ime-ja", default-features = false }
+
+# Embedded release profile guidance.
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+
+[profile.bench]
+opt-level = 2
